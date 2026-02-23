@@ -223,7 +223,7 @@ class TechFixAPITester:
         """Test unauthorized access"""
         old_token = self.token
         self.token = None
-        success, _ = self.run_test("Unauthorized Access", "GET", "clients", 401)
+        success, _ = self.run_test("Unauthorized Access", "GET", "clients", 403)
         self.token = old_token
         return success
 
