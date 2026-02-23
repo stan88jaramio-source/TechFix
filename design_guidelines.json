@@ -1,0 +1,129 @@
+{
+  "identity": {
+    "name": "TechFix Pro",
+    "persona": "Cyberpunk Repair Shop",
+    "tone": "High-Tech, Precise, Efficient, Trusted",
+    "target_audience": "Phone Repair Technicians & Shop Owners in Latin America",
+    "theme_mode": "dark"
+  },
+  "typography": {
+    "primary_font": "Chivo",
+    "secondary_font": "Manrope",
+    "mono_font": "JetBrains Mono",
+    "h1": "text-4xl md:text-5xl font-bold tracking-tight font-heading text-white",
+    "h2": "text-3xl font-semibold tracking-tight font-heading text-slate-100",
+    "h3": "text-2xl font-medium tracking-normal font-heading text-slate-200",
+    "body": "text-base font-normal leading-relaxed font-sans text-slate-300",
+    "label": "text-xs font-bold uppercase tracking-wider font-mono text-cyan-400/80",
+    "code": "font-mono text-sm text-cyan-300 bg-cyan-950/30 px-1 py-0.5 rounded"
+  },
+  "colors": {
+    "background": {
+      "default": "#020617",
+      "surface": "#0F172A",
+      "card": "#1E293B",
+      "overlay": "rgba(2, 6, 23, 0.8)"
+    },
+    "text": {
+      "primary": "#F8FAFC",
+      "secondary": "#94A3B8",
+      "muted": "#64748B",
+      "accent": "#22D3EE"
+    },
+    "brand": {
+      "primary": "#06B6D4",
+      "secondary": "#8B5CF6",
+      "accent": "#F472B6",
+      "whatsapp": "#22C55E"
+    },
+    "status": {
+      "received": "#94A3B8",
+      "diagnosing": "#FACC15",
+      "repairing": "#3B82F6",
+      "ready": "#22C55E",
+      "delivered": "#A855F7",
+      "critical": "#EF4444"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "default": "bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-xl",
+      "heavy": "bg-slate-950/80 backdrop-blur-2xl border border-white/5",
+      "light": "bg-white/5 backdrop-blur-md border border-white/10"
+    },
+    "borders": {
+      "default": "border border-slate-800",
+      "glow": "border border-cyan-500/50 shadow-[0_0_15px_rgba(6,182,212,0.3)]",
+      "tech": "border-l-2 border-l-cyan-500 border-y border-r border-slate-800"
+    },
+    "shadows": {
+      "card": "shadow-lg shadow-black/40",
+      "neon": "shadow-[0_0_10px_rgba(6,182,212,0.2)]",
+      "glow_text": "drop-shadow-[0_0_8px_rgba(34,211,238,0.5)]"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-cyan-600 hover:bg-cyan-500 text-white font-bold py-2 px-6 rounded-lg shadow-lg shadow-cyan-900/20 transition-all duration-300 active:scale-95",
+      "secondary": "bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 py-2 px-6 rounded-lg transition-all duration-300",
+      "whatsapp": "bg-[#22C55E] hover:bg-[#16A34A] text-white font-bold py-3 px-6 rounded-full shadow-[0_0_20px_rgba(34,197,94,0.4)] flex items-center gap-2 transition-transform hover:scale-105"
+    },
+    "cards": {
+      "dashboard": "bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/30 transition-colors duration-300",
+      "stat": "relative overflow-hidden bg-slate-800/40 border border-slate-700/50 rounded-xl p-6 group hover:bg-slate-800/60 transition-all"
+    },
+    "inputs": {
+      "default": "bg-slate-950/50 border border-slate-800 rounded-lg px-4 py-2 text-slate-200 focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/50 outline-none transition-all placeholder:text-slate-600"
+    },
+    "status_pills": {
+      "base": "px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider border",
+      "styles": {
+        "recibido": "bg-slate-950/50 text-slate-400 border-slate-700",
+        "diagnostico": "bg-yellow-950/30 text-yellow-400 border-yellow-800/50",
+        "reparando": "bg-blue-950/30 text-blue-400 border-blue-800/50 animate-pulse",
+        "listo": "bg-green-950/30 text-green-400 border-green-800/50 shadow-[0_0_10px_rgba(34,197,94,0.2)]",
+        "entregado": "bg-purple-950/30 text-purple-400 border-purple-800/50"
+      }
+    }
+  },
+  "layout_strategies": {
+    "dashboard_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 auto-rows-[minmax(180px,auto)] gap-4",
+    "page_container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8",
+    "section_spacing": "space-y-8"
+  },
+  "image_urls": {
+    "hero": "https://images.pexels.com/photos/7562087/pexels-photo-7562087.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "technician_working": "https://images.unsplash.com/photo-1576613109753-27804de2cba8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwzfHx0ZWNobmljaWFuJTIwcmVwYWlyaW5nJTIwc21hcnRwaG9uZSUyMHNvbGRlcmluZyUyMGNpcmN1aXQlMjBib2FyZHxlbnwwfHx8fDE3NzE4ODU4NDJ8MA&ixlib=rb-4.1.0&q=85",
+    "broken_phone": "https://images.pexels.com/photos/11921157/pexels-photo-11921157.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "circuit_detail": "https://images.unsplash.com/photo-1733749130045-c8777fd49509?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHw0fHx0ZWNobmljaWFuJTIwcmVwYWlyaW5nJTIwc21hcnRwaG9uZSUyMHNvbGRlcmluZyUyMGNpcmN1aXQlMjBib2FyZHxlbnwwfHx8fDE3NzE4ODU4NDJ8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "assets": {
+    "icons_library": "lucide-react",
+    "charts_library": "recharts",
+    "animations_library": "framer-motion"
+  },
+  "instructions_to_main_agent": [
+    "INSTALL_DEPENDENCIES: npm install lucide-react recharts framer-motion date-fns jspdf",
+    "THEME_SETUP: Ensure 'dark' class is applied to the root HTML element or body by default.",
+    "LAYOUT_RULE: Do not center the dashboard. Use a sidebar layout (collapsible on mobile) and a top bar for quick actions.",
+    "INTERACTIVITY: Add hover effects to all cards. Use 'framer-motion' for entering the dashboard elements (staggered fade-in).",
+    "WHATSAPP_BTN: Place a fixed floating action button (FAB) for WhatsApp at the bottom-right of the screen, z-index 50.",
+    "PDF_GENERATION: Use 'jspdf' to generate repair tickets. Design the ticket to look like a 'thermal receipt' (monospace font, dashed lines).",
+    "DATA_TESTID: Add data-testid attributes to all interactive elements (buttons, inputs, cards) for testing.",
+    "STATUS_WORKFLOW: Implement the status flow: Recibido -> Diagnostico -> Reparando -> Listo -> Entregado. Visually distinguish these states with colors.",
+    "CRITICAL: Do NOT use pure black (#000000). Use the provided Slate scale (#020617, #0F172A).",
+    "ACCESSIBILITY: Ensure text contrast ratios are met. Cyan text on dark slate is good, but check lighter grays.",
+    "LANGUAGE: The UI must be in Spanish (Recibido, Clientes, Reparaciones, etc.)."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for modals and sticky headers.",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms.",
+    "You MUST NOT center align the app container. This disrupts the human natural reading flow of text.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN."
+  ]
+}
